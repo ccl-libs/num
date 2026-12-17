@@ -33,7 +33,7 @@ For more examples and API details, see [Usage Documentation](docs/usage.md).
 
 ## Manual Integration
 
-Download [Num.h](https://github.com/DanielArndt0/Num/blob/main/include/Num.h) and add it to your project's include directory.
+Download [Num.h](https://github.com/ccl-libs/num/blob/main/include/Num.h) and add it to your project's include directory.
 
 Include the header with `#include "Num.h"`. No separate compilation or external libraries are required.
 
@@ -46,7 +46,7 @@ include(FetchContent)
 
 FetchContent_Declare(
     Num
-    GIT_REPOSITORY https://github.com/DanielArndt0/Num.git
+    GIT_REPOSITORY https://github.com/ccl-libs/num.git
     GIT_TAG v1.0.0
 )
 
